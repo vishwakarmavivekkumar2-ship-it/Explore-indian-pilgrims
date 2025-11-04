@@ -1,0 +1,132 @@
+/* ================================
+   CONTACT PAGE PROFESSIONAL STYLE
+   ================================ */
+
+/* ----- Global Reset ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ----- Body Styling ----- */
+body {
+  background: #f3f6fa;               /* Soft light background */
+  color: #333;                       /* Professional text color */
+  line-height: 1.6;
+  padding: 40px 20px;
+}
+
+/* ----- Contact Section Layout ----- */
+.contact-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;    /* Two-column layout */
+  gap: 40px;
+  background: #e1e7d4;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* ----- Left Side: Contact Info ----- */
+.contact-info {
+  background-image : url('https://wallpaperaccess.com/full/6883021.jpg') ;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 50px 40px;
+}
+
+.contact-info h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  font-size: 15px;
+  color: #eaf4ff;
+  margin-bottom: 25px;
+}
+
+.info-list {
+  list-style: none;
+}
+
+.info-list li {
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.info-list strong {
+  color: #ffffff;
+}
+
+/* ----- Right Side: Form ----- */
+.contact-form {
+  padding: 50px 40px;
+}
+
+.contact-form h2 {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #007bff;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+  outline: none;
+}
+
+/* Submit button */
+button {
+  background: #007bff;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background: #0056d2;
+  transform: translateY(-2px);
+}
+
+/* ----- Responsive Design ----- */
+@media (max-width: 900px) {
+  .contact-section {
+    grid-template-columns: 1fr;   /* Single column for mobile */
+  }
+
+  .contact-info, .contact-form {
+    padding: 30px 20px;
+  }
+}
